@@ -1,48 +1,47 @@
-# C_Projetos
+# Projetos em C
 
-Este projeto foi desenvolvido como um desafio do **CS50 (Harvard)**, integrando conceitos de lógica de programação em C com fundamentos de [Engenharia Elétrica / Robótica] e Projetos Pessoais.
+Rascunho de README para `rubensmacielgomes/C_Projetos`.
 
-## ⚡ Visão Geral
+## Visão geral
 
-O objetivo destes projetos é demonstrar o uso de **C** para Automação Industrial, Robótica dentro do Spectro na Engenharia Elétrica.
+Exercícios de C do CS50 e projetos pessoais de automação,
+com foco em lógica de programação e sistemas embarcados.
 
-### 🛠 Stack Tecnológica (Engenharia & Dev)
+## Conteúdo atual
 
-* **Linguagem:** C (padrão C11)
-* **Ambiente:** Linux (Fedora/Terminal/LazyVim)
-* **Compilador:** GCC com flags de otimização
-* **Bibliotecas:** `stdio.h`, `math.h` (para cálculos trigonométricos de incidência solar)
+- `Cs50_2026/`: exercícios `adivinha`, `adivinhacao` e `speller`.
+- `Cs50_2026/libcs50-11.0.3/`: biblioteca fornecida pelo CS50.
+- `Projetos_C/`: calculadora, aritmética, data e hora e aulas.
 
----
+## Como compilar
 
-## 🚀 Funcionalidades para Engenharia
+Use GCC com avisos habilitados.
 
-* **Cálculo de Precisão:** Implementação de funções matemáticas para [ex: torque de motores / eficiência energética].
-* **Interface via Terminal:** Entrada de dados via `argc` e `argv` para automação de testes.
-* **Gestão de Memória:** Uso eficiente de recursos, essencial para sistemas embarcados e microcontroladores.
+```bash
+gcc -Wall -Wextra -o calculadora Projetos_C/calculadora.c
+./calculadora
+```
 
----
+Para o projeto `speller`, use o `Makefile` da pasta:
 
-## ⚙️ Compilação e Uso (Terminal Linux)
+```bash
+cd Cs50_2026/speller
+make
+./speller texts/cat.txt
+```
 
-Para transformar o código-fonte em um executável robusto:
+## Pendências
 
-1. **Compilar com flags de aviso (Boas práticas):**
+- README original com bloco de código sem fechar e links quebrados.
+- Remover binários compilados e pastas `.idea` do repositório.
+- A biblioteca `libcs50` tem licença própria: não cubra ela com
+  uma licença MIT genérica na raiz.
+- Descriptions e topics ainda genéricos.
 
-   ```bash
-   gcc projeto.c -Wall -lm -o simulador
+## Honestidade acadêmica
 
-🔬 Conexão com a Engenharia Elétrica & Robótica
-Este projeto reflete minha transição de 20 anos como Designer Digital para a Engenharia, unindo a clareza visual na documentação com a precisão lógica necessária para:
+Projetos do CS50 mantidos para portfólio pessoal.
 
-Sistemas de Monitoramento de Energia Limpa.
+## Licença
 
-Algoritmos de controle para Robótica assistiva (Saúde).
-
-🎓 Créditos e Honestidade Acadêmica
-Projeto desenvolvido por Rubens Maciel Gomes para o curso CS50.
-Nota: Este repositório cumpre a política de honestidade acadêmica, servindo apenas para demonstração de portfólio pessoal.
-
----
-
-*Mantido por Rubens Maciel Gomes*
+Código autoral: a definir. `libcs50` mantém a licença original.
